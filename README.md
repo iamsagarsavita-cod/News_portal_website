@@ -23,7 +23,7 @@ The local Vite server proxies `/api/news` to GNews. In production, the Vercel fu
 | --------------- | ----------------------------------------------------------------------- |
 | `GNEWS_API_KEY` | GNews API key used by the local Vite proxy and Vercel serverless function. Keep this file private and never commit it. |
 
-For Vercel, add `GNEWS_API_KEY` under the project's Environment Variables for Production, then redeploy. Keep the key out of `VITE_` variables: those are included in browser builds. The serverless function only allows the headlines and search endpoints and forwards the key in the `X-Api-Key` header.
+For Vercel, add `GNEWS_API_KEY` under the project's Environment Variables for Production, then redeploy. Keep the key out of `VITE_` variables: those are included in browser builds. The serverless function only allows the headlines and search endpoints and forwards the key in the `Api-Key` header.
 
 ## App behavior
 
